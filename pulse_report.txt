@@ -1,0 +1,203 @@
+Pulse Report
+-------------
+Time: 2025-07-31 12:26:15
+Heart Rate: 95.23 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:32:35
+Heart Rate: 95.71 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:34:19
+Heart Rate: 120.68 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:37:39
+Heart Rate: 120.91 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:38:41
+Heart Rate: 167.45 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:39:45
+Heart Rate: 113.91 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:40:21
+Heart Rate: 60.18 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:40:59
+Heart Rate: 96.09 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:45:45
+Heart Rate: 168.94 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 12:46:34
+Heart Rate: 180.97 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 13:58:37
+Heart Rate: 126.61 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 13:59:26
+Heart Rate: 127.65 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 14:15:51
+Heart Rate: 113.51 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 14:27:53
+Heart Rate: 225.39 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 14:28:17
+Heart Rate: 164.12 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 14:28:40
+Heart Rate: 225.88 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 15:06:42
+Heart Rate: 89.42 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 16:39:43
+Heart Rate: 53.34 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 19:18:51
+Heart Rate: 203.85 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-07-31 19:22:36
+Heart Rate: 41.83 BPM
+Status: குறைந்த இதயத் துடிப்பு - கவனிக்க வேண்டும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-08-01 12:35:57
+Heart Rate: 102.29 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-08-01 12:36:52
+Heart Rate: 174.66 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-08-01 12:39:27
+Heart Rate: 108.14 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-08-01 12:40:24
+Heart Rate: 174.25 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-08-01 12:41:11
+Heart Rate: 169.64 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-08-01 12:41:47
+Heart Rate: 211.84 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-10-14 19:51:47
+Heart Rate: 95.34 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-10-14 19:53:03
+Heart Rate: 78.10 BPM
+Status: இது சாதாரண இதயத் துடிப்பு
+Location: Paravai, Madurai
+
+Pulse Report
+-------------
+Time: 2025-10-25 10:28:52
+Heart Rate: 144.55 BPM
+Status: மிகுந்த இதயத் துடிப்பு - மருத்துவரை அணுகவும்
+Location: Paravai, Madurai
+
